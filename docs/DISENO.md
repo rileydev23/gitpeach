@@ -1,6 +1,6 @@
 # Sistema de diseño de GitPeach
 
-<!-- peach-hijo: DISENO v1.0 -->
+<!-- peach-hijo: DISENO v1.1 -->
 > GitPeach comparte su sistema de diseño con las demás apps Peach (TextPeach, RestPeach): mismos colores,
 > componentes, atajos y tono, para que pasar de una a otra no cueste nada. Muchas de esas reglas nacieron aquí.
 > Este documento las aplica a GitPeach y agrega lo propio, marcado como **Propio de GitPeach**. Si cambias algo
@@ -200,7 +200,7 @@ Unidad base de 2 px. Toolbar `Padding="8,6"`, botones con `Spacing="4"`, separad
 `Border Width="1" Margin="6,2"`. Barra de estado `Padding="10,3"`. Filas del historial de 24 px de alto; filas
 de archivos `Margin="8,2"` con columnas `22,*,Auto`. Diálogos `Margin="18"`, botones `MinWidth=84`, el principal
 primero a la derecha. Botón `CornerRadius=3`, `Padding="10,4"`. `GridSplitter` de 4 px. Sin sombras ni
-degradados (salvo el logo).
+degradados.
 
 ---
 
@@ -395,9 +395,12 @@ Todos declarados en XAML y listados en `ViewModels/Shortcuts.cs` (F1).
 
 - Glifos Unicode: `★` favorito, `✕` cerrar, `●` rama actual, `↶` descartar, `+`/`−` stage/unstage, `⧉` abrir en
   ventana, `⋯` más, `?` ayuda.
-- **Logo:** durazno naranja-rosa (`#ffb668 → #ee4662`) con hoja verde y ramas de git blancas. Cada app Peach tiene
-  su fruta y color. Va en `app.ico`, `icon64.png` y `logo.png`; en la barra de título, "Acerca de" y los estados
-  vacíos, **nunca** en la barra de pestañas.
+- **Logo:** mosaico de 2×2 con tres piezas en tonos rojo coral (`#ff7a6b`, `#ee4662`, `#cf2458`) y una hoja verde
+  (`#6cc070`) arriba a la derecha: dos commits unidos por una rama. Colores planos, sin
+  degradados. Cada app Peach tiene su color y sus piezas para distinguirse en la barra de tareas; la hoja es lo
+  que las une.
+  Va en `app.ico`, `icon64.png` y `logo.png`; en la barra de título, "Acerca de" y los estados vacíos, **nunca** en
+  la barra de pestañas.
 - El nombre es **GitPeach**, una palabra. Un fork debe usar otro nombre y logo.
 
 ---
